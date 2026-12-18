@@ -22,7 +22,7 @@ Leave out the `tailwindcss`, `drizzle` and `better-auth` add-ons; Sailor sets th
 Then install Sailor:
 
 ```bash
-npm install github:jonkristian/sailorcms
+npm install github:sailorcms/cms
 npx sailor core:init # Initializes the cms by copying required files into your project.
 npx sailor db:update # Regenerate files from your templates & updates your database.
 ```
