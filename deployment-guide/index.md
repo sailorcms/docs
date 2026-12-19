@@ -22,11 +22,9 @@ Sailor CMS is built with SvelteKit, which means it can be deployed anywhere Node
 - **VPS/Dedicated Servers** - Full control over your hosting environment
 - **Docker** - Containerized deployments for consistent environments
 
-### Database Options
+### Database
 
-- **SQLite** - File-based database, perfect for small to medium sites
-- **PostgreSQL** - Robust database for high-traffic applications
-- **Turso** - Edge SQLite database for global performance
+Sailor uses SQLite, a file-based database. PostgreSQL support is planned for a coming release.
 
 ## Quick Deployment
 

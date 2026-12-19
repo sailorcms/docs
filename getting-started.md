@@ -43,7 +43,7 @@ The installer will:
 
 ## Environment Setup
 
-`core:init` creates a `.env` for you (when one didn't already exist) from the annotated `.env.sailor` reference, with a freshly generated `BETTER_AUTH_SECRET` and `DATABASE_URL=file:./sailor.sqlite`. Fill in the extras you need (Turso/Postgres URL, S3 storage, SMTP, OAuth) right there.
+`core:init` creates a `.env` for you (when one didn't already exist) from the annotated `.env.sailor` reference, with a freshly generated `BETTER_AUTH_SECRET` and `DATABASE_URL=file:./sailor.sqlite`. Fill in the extras you need (S3 storage, SMTP, OAuth) right there.
 
 If you already had a `.env`, the installer leaves it alone. In that case make sure it has at minimum:
 
@@ -141,7 +141,6 @@ Ready to deploy your Sailor CMS to production? See the complete **[Deployment Gu
 **Database errors?**
 
 - Verify `DATABASE_URL` format is correct
-- For Turso, ensure `DATABASE_AUTH_TOKEN` is set
 - Check network connectivity to database
 
 **`db:update` reports "Schema drift detected"?**

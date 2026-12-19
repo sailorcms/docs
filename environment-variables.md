@@ -43,22 +43,10 @@ PUBLIC_BASE_URL=https://yourdomain.com
 ### Database (Required)
 
 ```env
-# SQLite (Local)
 DATABASE_URL=file:./sailor.sqlite
 ```
 
-```env
-# Turso (Remote SQLite) - auth token can be in URL or separate env var
-DATABASE_URL=libsql://your-database.turso.io?authToken=your-token
-# OR
-DATABASE_URL=libsql://your-database.turso.io
-DATABASE_AUTH_TOKEN=your-auth-token
-```
-
-```env
-# PostgreSQL
-DATABASE_URL=postgresql://user:password@localhost:5432/sailor
-```
+Sailor uses SQLite. PostgreSQL support is planned for a coming release.
 
 ## Email
 

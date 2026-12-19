@@ -285,7 +285,7 @@ type GlobalsMultipleResult<T> = {
 
 The `search()` function queries a denormalized `search_index` table that's populated automatically on content save (via `SearchIndexService` hooks). Matching items are re-fetched through `getCollections`/`getGlobals`, so results carry `.url`, blocks, and ACL just like the other utilities.
 
-On SQLite/Turso, search uses FTS5 with the trigram tokenizer (substring-friendly: "sail" finds "sailor", "mail" finds "email"). If FTS5 isn't available or returns zero matches, it falls back to a case-insensitive LIKE on title + indexed text.
+Search uses SQLite's FTS5 with the trigram tokenizer (substring-friendly: "sail" finds "sailor", "mail" finds "email"). If FTS5 isn't available or returns zero matches, it falls back to a case-insensitive LIKE on title + indexed text.
 
 ```typescript
 import { search } from 'sailorcms/utils/index';
