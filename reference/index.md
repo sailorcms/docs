@@ -27,4 +27,4 @@ Learn about the internal APIs that power Sailor CMS:
 - **File Handling**: Upload and storage management
 - **Settings Management**: Configuration APIs
 
-[Explore Utilities Documentation]({{ site.baseurl }}{% link reference/utilities.md %})
+[Explore Utilities Documentation](./utilities.md)

@@ -39,7 +39,7 @@ The fastest way to get started is with Coolify or any Node.js hosting platform:
 
 > **Note**: Sailor CMS ships with `@sveltejs/adapter-node` by default. If you want to deploy to Vercel or Netlify, you'll need to swap the `adapter` option of `sveltekit({...})` in your `vite.config.ts`. See the [SvelteKit adapter docs](https://svelte.dev/docs/kit/adapters) for details.
 
-[Learn more about specific deployment methods]({{ site.baseurl }}{% link deployment-guide/deployment.md %})
+[Learn more about specific deployment methods](./deployment.md)
 
 ## Environment Configuration
 
@@ -58,4 +58,4 @@ S3_ACCESS_KEY_ID="your-access-key"
 S3_SECRET_ACCESS_KEY="your-secret-key"
 ```
 
-[Complete Environment Variables Reference]({{ site.baseurl }}{% link environment-variables.md %})
+[Complete Environment Variables Reference](../environment-variables.md)

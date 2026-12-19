@@ -48,4 +48,4 @@ All resources support standard CRUD operations:
 
 The system works immediately with secure defaults. Customize roles in your settings file only if you need different permissions.
 
-[Learn more about Configuration]({{ site.baseurl }}{% link rbac/acl.md %})
+[Learn more about Configuration](./acl.md)

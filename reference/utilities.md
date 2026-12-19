@@ -678,7 +678,7 @@ file everywhere it is used:
   generated. On Cloudflare it becomes `gravity`.
 
 A file field can also crop each use on its own, see the `crop` option under
-File Fields in [Field Types]({{ site.baseurl }}{% link core-concepts/field-types.md %}). `getImage()` reads that
+File Fields in [Field Types](../core-concepts/field-types.md). `getImage()` reads that
 crop from the file object, cuts it first and sizes the result, and the focal
 point is then not used. Cropped uses are always served by sailor's own
 transform endpoint, since transform services take no crop.
@@ -879,7 +879,7 @@ Collections load blocks by default. File fields contain complete file objects:
 {/each}
 ```
 
-To let editors change blocks right on the page, spread `edit()` from `sailorcms/utils/edit` onto them. See [On-Page Editing]({{ site.baseurl }}{% link core-concepts/on-page-editing.md %}).
+To let editors change blocks right on the page, spread `edit()` from `sailorcms/utils/edit` onto them. See [On-Page Editing](../core-concepts/on-page-editing.md).
 
 ## Working with Content
 

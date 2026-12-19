@@ -59,10 +59,10 @@ Declare your site's audiences in settings, such as private and business customer
 
 ## Next Steps
 
-- [Learn about Templates]({{ site.baseurl }}{% link core-concepts/templates.md %})
-- [Explore Field Types]({{ site.baseurl }}{% link core-concepts/field-types.md %})
-- [Translate Content]({{ site.baseurl }}{% link core-concepts/content-translation.md %})
-- [Edit on the Page]({{ site.baseurl }}{% link core-concepts/on-page-editing.md %})
-- [Connect Claude]({{ site.baseurl }}{% link core-concepts/connecting-claude.md %})
-- [Set up Redirects]({{ site.baseurl }}{% link core-concepts/redirects.md %})
-- [Show Blocks per Audience]({{ site.baseurl }}{% link core-concepts/audiences.md %})
+- [Learn about Templates](./templates.md)
+- [Explore Field Types](./field-types.md)
+- [Translate Content](./content-translation.md)
+- [Edit on the Page](./on-page-editing.md)
+- [Connect Claude](./connecting-claude.md)
+- [Set up Redirects](./redirects.md)
+- [Show Blocks per Audience](./audiences.md)

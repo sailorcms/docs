@@ -148,7 +148,7 @@ export const postsCollection: CollectionDefinition = {
 
 ### Localization
 
-`localized: true` (declared at the top of the template, not in `options`) opts the collection into per-locale translations: editable fields move to a `_locales` sibling table, each translation owns its own slug / status / blocks / file picks. See [Content Translation]({{ site.baseurl }}{% link core-concepts/content-translation.md %}).
+`localized: true` (declared at the top of the template, not in `options`) opts the collection into per-locale translations: editable fields move to a `_locales` sibling table, each translation owns its own slug / status / blocks / file picks. See [Content Translation](./content-translation.md).
 
 ### Registration
 
@@ -460,7 +460,7 @@ export const menusGlobal: GlobalDefinition = {
 
 ### Localization (repeatable globals)
 
-`localized: true` at the top of a repeatable global's template (e.g. FAQs, menus) enables per-locale translations. Flat singletons (`dataType: 'flat'`) are not localized in v1. See [Content Translation]({{ site.baseurl }}{% link core-concepts/content-translation.md %}).
+`localized: true` at the top of a repeatable global's template (e.g. FAQs, menus) enables per-locale translations. Flat singletons (`dataType: 'flat'`) are not localized in v1. See [Content Translation](./content-translation.md).
 
 ### Registration
 
