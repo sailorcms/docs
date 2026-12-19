@@ -53,7 +53,7 @@ Old addresses are sent on to where the content lives now, and addresses that lea
 
 ### Audiences
 
-Declare the sides of your site in settings, such as private and business customers, and every block gets a Shown to setting. Visitors switch between sides on the same page, or the site picks one for them.
+Declare your site's audiences in settings, such as private and business customers, and every block gets a Shown to setting. Visitors switch between audiences on the same page, or the site picks one for them.
 
 ---
 
